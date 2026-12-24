@@ -57,9 +57,18 @@
   .ico svg{width:22px; height:22px; display:block}
   .yt{background:#ff0033}.ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#bc1888)}
   .blog{background:#03c75a}.book{background:#5a6b8c}.gift{background:#7d5fff}
+  .blog-en{background:#ed1c24}
   .t{display:flex; flex-direction:column}
   .t b{font-size:15px}.t span{font-size:12.5px; color:var(--muted)}
   .arrow{margin-left:auto; color:var(--muted)}
+  /* 다른 언어 */
+  .langs{display:flex; justify-content:center; gap:10px; margin-top:18px}
+  .langs a{color:var(--cream); text-decoration:none; font-size:14px; padding:9px 18px;
+    border:1px solid var(--line); border-radius:999px}
+  .langs a:hover{border-color:var(--gold)}
+  .lang-h{font-size:16px; color:var(--gold2); margin:34px 0 0; scroll-margin-top:20px}
+  .lang-h + .links{margin-top:12px}
+  :lang(ja){font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
   /* 푸터 */
   .foot{text-align:center; color:var(--muted); font-size:12px; margin-top:34px; line-height:1.8}
   .foot .gold{color:var(--gold2)}
@@ -72,6 +81,11 @@
     <p class="sig">이미 임한 나라 — <b>그리스도 안에서</b></p>
     <p class="identity">오늘도 살아계신 하나님을, 그리스도 안에서.
       그 통치가 당신의 법정과 통장과 식탁에 닿습니다.</p>
+
+    <div class="langs">
+      <a href="#english" lang="en">English</a>
+      <a href="#japanese" lang="ja">日本語</a>
+    </div>
 
     <div class="dawn"></div>
 
@@ -110,6 +124,31 @@
       <a class="card" href="https://pf.kakao.com/_xaZcGX">
         <span class="ico book"><svg viewBox="0 0 24 24" fill="#fff"><path d="M4 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v15l-6-3-6 3zm14 0h2a0 0 0 0 1 0 0v13"/></svg></span>
         <span class="t"><b>책 《He is alive!》 소식 먼저 받기</b><span>출간 소식은 카카오 채널에서</span></span>
+        <span class="arrow">›</span>
+      </a>
+    </nav>
+
+    <!-- 영어 -->
+    <h2 class="lang-h" id="english" lang="en">English</h2>
+    <nav class="links" lang="en" aria-label="English">
+      <a class="card" href="https://www.youtube.com/@BibleStoriesbyDaul">
+        <span class="ico yt"><svg viewBox="0 0 24 24" fill="#fff"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM9.8 15.3V8.7l5.7 3.3z"/></svg></span>
+        <span class="t"><b>YouTube · Bible Stories by Daul</b><span>True stories and Bible passages</span></span>
+        <span class="arrow">›</span>
+      </a>
+      <a class="card" href="en/">
+        <span class="ico blog-en"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg></span>
+        <span class="t"><b>Blog · Bible Stories by Daul</b><span>The written stories behind the videos</span></span>
+        <span class="arrow">›</span>
+      </a>
+    </nav>
+
+    <!-- 일본어 (일본어 블로그가 열리면 여기에 카드 추가) -->
+    <h2 class="lang-h" id="japanese" lang="ja">日本語</h2>
+    <nav class="links" lang="ja" aria-label="日本語">
+      <a class="card" href="https://www.youtube.com/@seishomonogatari">
+        <span class="ico yt"><svg viewBox="0 0 24 24" fill="#fff"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM9.8 15.3V8.7l5.7 3.3z"/></svg></span>
+        <span class="t"><b>YouTube · 聖書ものがたり</b><span>ショート動画・証し・聖書の学び</span></span>
         <span class="arrow">›</span>
       </a>
     </nav>
