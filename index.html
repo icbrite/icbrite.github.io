@@ -2,166 +2,357 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>He is alive! — 이미 임한 나라</title>
-<meta name="description" content="오늘도 살아계신 하나님을, 그리스도 안에서. 다울의 성경 묵상 · 강해 쇼츠 · 책." />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>He is alive! — 매일 한 구절을 함께 외웁니다</title>
+<meta name="description" content="말씀에 목마른 사람들이 매일 한 구절을 뜻을 알고 함께 외웁니다. 카카오톡으로 구절을 받아 보십시오." />
 <link rel="canonical" href="https://heisalivetoday.com/" />
-<!-- 오픈그래프(카톡·SNS 공유 시 미리보기) -->
-<meta property="og:title" content="He is alive! — 이미 임한 나라" />
-<meta property="og:description" content="오늘도 살아계신 하나님을, 그리스도 안에서." />
+<!-- 카톡·SNS 공유 미리보기 -->
+<meta property="og:title" content="He is alive! — 매일 한 구절을 함께 외웁니다" />
+<meta property="og:description" content="말씀에 목마른 사람들이 매일 한 구절을 뜻을 알고 함께 외웁니다." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://heisalivetoday.com/" />
-<meta property="og:image" content="https://heisalivetoday.com/kakao_profile.png" />
+<meta property="og:image" content="https://heisalivetoday.com/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="theme-color" content="#0E1218" />
 <link rel="icon" type="image/png" href="kakao_profile.png" />
 <link rel="apple-touch-icon" href="kakao_profile.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&display=swap" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <style>
   :root{
-    --bg:#161b29; --bg2:#1f2638; --card:#222b40; --line:#33405c;
-    --gold:#e8b04b; --gold2:#f6c96b; --cream:#f3ede1; --muted:#9fb0cc;
+    --well:#0E1218; --navy:#1B2333; --paper:#F6F0E4;
+    --gold:#E2A93B; --gold-hi:#F5CB6E; --red:#B4261F;
+    --on-dark:#F1EBDD; --on-dark-soft:#A7AFBD;
+    --ink:#1F1A15; --ink-soft:#6A6157; --rule:#D9CDB6;
+    --serif:"Noto Serif KR","KoPub Batang","Batang",serif;
+    --sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    /* 물줄기가 흐르는 왼쪽 자리와 글이 시작하는 자리 */
+    --stream:26px; --text:58px; --right:22px;
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:"Pretendard","Apple SD Gothic Neo","맑은 고딕",system-ui,sans-serif;
-    background:
-      radial-gradient(1200px 500px at 50% -10%, rgba(232,176,75,.18), transparent 60%),
-      linear-gradient(180deg,var(--bg),var(--bg2));
-    color:var(--cream); min-height:100vh; line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  .wrap{max-width:520px; margin:0 auto; padding:42px 20px 60px}
-  /* 히어로 */
-  .brand{font-size:40px; font-weight:800; letter-spacing:-.5px; text-align:center;
-    background:linear-gradient(180deg,var(--gold2),var(--gold));
-    -webkit-background-clip:text; background-clip:text; color:transparent;}
-  .sig{text-align:center; color:var(--cream); font-size:15px; margin-top:8px; opacity:.92}
-  .sig b{color:var(--gold2)}
-  .identity{text-align:center; color:var(--muted); font-size:13.5px; margin:14px auto 0; max-width:430px}
-  .dawn{height:2px; width:120px; margin:22px auto; border-radius:2px;
-    background:linear-gradient(90deg,transparent,var(--gold),transparent); opacity:.7}
-  /* 주 CTA */
-  .cta{display:block; text-decoration:none; text-align:center; margin:18px 0 8px;
-    padding:16px 18px; border-radius:16px; font-weight:700; font-size:16px;
-    color:#2a1c00; background:linear-gradient(180deg,var(--gold2),var(--gold));
-    box-shadow:0 8px 24px rgba(232,176,75,.25); transition:transform .12s ease}
-  .cta:active{transform:scale(.98)}
-  .cta small{display:block; font-weight:600; font-size:12px; opacity:.7; margin-top:2px}
-  /* 링크 카드 */
-  .links{display:flex; flex-direction:column; gap:12px; margin-top:22px}
-  .card{display:flex; align-items:center; gap:14px; text-decoration:none;
-    background:var(--card); border:1px solid var(--line); border-radius:14px;
-    padding:15px 16px; color:var(--cream); transition:border-color .15s, transform .12s}
-  .card:hover{border-color:var(--gold)}
-  .card:active{transform:scale(.99)}
-  .ico{width:40px; height:40px; flex:0 0 40px; border-radius:11px; display:grid; place-items:center}
-  .ico svg{width:22px; height:22px; display:block}
-  .yt{background:#ff0033}.ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#bc1888)}
-  .blog{background:#03c75a}.book{background:#5a6b8c}.gift{background:#7d5fff}
-  .blog-en{background:#ed1c24}
-  .t{display:flex; flex-direction:column}
-  .t b{font-size:15px}.t span{font-size:12.5px; color:var(--muted)}
-  .arrow{margin-left:auto; color:var(--muted)}
-  /* 다른 언어 */
-  .langs{display:flex; justify-content:center; gap:10px; margin-top:18px}
-  .langs a{color:var(--cream); text-decoration:none; font-size:14px; padding:9px 18px;
-    border:1px solid var(--line); border-radius:999px}
-  .langs a:hover{border-color:var(--gold)}
-  .lang-h{font-size:16px; color:var(--gold2); margin:34px 0 0; scroll-margin-top:20px}
-  .lang-h + .links{margin-top:12px}
+  @media (min-width:760px){ :root{ --stream:9vw; --text:17vw; --right:7vw } }
+  @media (min-width:1280px){ :root{ --stream:12vw; --text:21vw; --right:10vw } }
+
+  *{box-sizing:border-box; margin:0; padding:0}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{font-family:var(--sans); font-size:17px; line-height:1.75; color:var(--ink);
+    background:var(--paper); word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased}
+  a{color:inherit; text-underline-offset:.28em; text-decoration-thickness:1px}
+  :focus-visible{outline:3px solid var(--gold); outline-offset:4px; border-radius:3px}
+  h1,h2,h3{font-family:var(--serif); font-weight:700; line-height:1.4; text-wrap:balance}
+  h2{font-size:clamp(27px,4.2vw,44px); letter-spacing:-.02em}
+  :lang(en),:lang(ja){word-break:normal}
   :lang(ja){font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
-  /* 푸터 */
-  .foot{text-align:center; color:var(--muted); font-size:12px; margin-top:34px; line-height:1.8}
-  .foot .gold{color:var(--gold2)}
+
+  .page{position:relative; overflow:hidden}
+  .in{position:relative; z-index:2; padding-left:var(--text); padding-right:var(--right)}
+  .p{max-width:34em}
+  .p + .p{margin-top:1em}
+
+  /* 물줄기 */
+  #stream{position:absolute; left:0; top:0; width:100%; height:100%; z-index:1; pointer-events:none;
+    -webkit-mask-image:linear-gradient(#000 calc(var(--wet,200%) - 70px),transparent var(--wet,200%));
+    mask-image:linear-gradient(#000 calc(var(--wet,200%) - 70px),transparent var(--wet,200%))}
+
+  /* 성경 구절 */
+  .verse{font-family:var(--serif); font-weight:500; font-size:clamp(20px,2.5vw,27px); line-height:1.8; max-width:25em}
+  .verse cite{display:block; font-family:var(--sans); font-style:normal; font-size:15px; font-weight:500; margin-top:.5em; opacity:.75}
+
+  .btn{display:inline-flex; align-items:center; min-height:56px; padding:12px 26px; border-radius:6px;
+    background:var(--gold); color:#231803; font-weight:700; font-size:18px; text-decoration:none;
+    transition:background .15s}
+  .btn:hover{background:var(--gold-hi)}
+  .btn-note{margin-top:10px; font-size:15px}
+
+  /* 맨 위 */
+  .top{position:absolute; z-index:3; top:0; left:0; right:0; display:flex; justify-content:space-between; align-items:center;
+    padding:14px var(--right) 0 var(--stream); color:var(--on-dark)}
+  .top b{font-family:var(--serif); font-size:19px; letter-spacing:-.01em}
+  .top nav{display:flex; gap:4px}
+  .top nav a{font-size:15px; text-decoration:none; padding:10px 8px; opacity:.85}
+  .top nav a:hover{opacity:1; text-decoration:underline}
+
+  /* 1. 목마름 */
+  .thirst{position:relative; color:var(--on-dark); background:var(--well); min-height:max(100svh,700px)}
+  .thirst .well{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 100%}
+  .thirst::after{content:""; position:absolute; inset:0;
+    background:linear-gradient(180deg,rgba(14,18,24,.62) 0%,rgba(14,18,24,.34) 55%,rgba(14,18,24,0) 74%,var(--well) 100%)}
+  .thirst .in{padding-top:clamp(104px,17svh,190px)}
+  h1{font-size:clamp(33px,5.6vw,64px); letter-spacing:-.03em; line-height:1.36}
+  h1 span{display:inline-block}
+  .thirst .verse{margin-top:26px; color:var(--on-dark); font-size:clamp(17px,1.9vw,21px); max-width:23em}
+  .thirst .act{margin-top:32px}
+  .thirst .btn-note{color:var(--on-dark-soft)}
+
+  /* 2. 왜 외우는가 → 어둠에서 종이색으로 */
+  .why{color:var(--on-dark);
+    background:linear-gradient(180deg,var(--well) 0,var(--navy) 60%,var(--navy) calc(100% - 300px),#4E4A55 calc(100% - 210px),#A98B62 calc(100% - 115px),#E6D2A8 calc(100% - 45px),var(--paper) 100%);
+    padding:88px 0 370px}
+  .why .p{color:#D5D3CC; margin-top:22px}
+  .why .verse{margin-top:52px; color:var(--gold-hi)}
+
+  /* 3. 세 걸음 */
+  .steps{padding:36px 0 70px}
+  .steps .lead{margin-top:14px; color:var(--ink-soft)}
+  .steps ol{list-style:none; margin-top:44px; display:grid; gap:54px}
+  .steps li{position:relative; max-width:46em}
+  /* 물줄기 위의 점 */
+  .steps li::before{content:""; position:absolute; top:.62em; left:calc(var(--stream) - var(--text) - 9px + var(--dx,0px));
+    width:18px; height:18px; border-radius:50%; background:var(--paper); border:4px solid #9A6A12}
+  .steps h3{font-size:23px}
+  .steps li p{margin-top:8px; max-width:34em}
+  .go{display:inline-block; margin-top:10px; padding:6px 0; font-weight:700; text-decoration-color:var(--gold); text-decoration-thickness:2px}
+  .go:hover{text-decoration-thickness:4px}
+
+  /* 외워 보기 */
+  .try{margin-top:24px; padding:26px 0 8px; border-top:1px solid var(--rule)}
+  .try .label{font-size:15px; color:var(--ink-soft); margin:0}
+  .try .verse{margin-top:10px; line-height:2.05}
+  .w{display:inline; border:0; background:none; font:inherit; color:inherit; padding:0; border-bottom:2px solid transparent;
+    transition:color .35s,border-color .35s}
+  .w.hid{color:transparent; border-bottom-color:#B08A3E; cursor:pointer}
+  .try-row{display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; margin-top:16px}
+  .try button.next{font:inherit; font-weight:700; min-height:48px; padding:8px 20px; border-radius:6px; cursor:pointer;
+    border:2px solid var(--ink); background:none; color:var(--ink)}
+  .try button.next:hover{background:var(--ink); color:var(--paper)}
+  .try .say{font-size:15px; color:var(--ink-soft); margin:0}
+
+  /* 4. 채워짐 */
+  .filled{padding:60px 0 0}
+  .filled .p{margin-top:20px}
+  .own{margin-top:44px; font-family:var(--serif); font-weight:500; font-size:clamp(19px,2.2vw,23px); line-height:1.95; max-width:27em}
+  .own small{display:block; font-family:var(--sans); font-size:15px; color:var(--ink-soft); margin-top:.5em}
+  .heart{position:relative; z-index:2; display:block; width:min(86vw,500px); height:auto; mix-blend-mode:multiply;
+    -webkit-mask:linear-gradient(90deg,transparent,#000 9%),linear-gradient(transparent,#000 12%); -webkit-mask-composite:source-in;
+    mask:linear-gradient(90deg,transparent,#000 9%) intersect,linear-gradient(transparent,#000 12%);
+    margin:150px 0 0 calc(var(--stream) - min(86vw,500px)*.075)}
+  .receive{padding-top:26px; padding-bottom:84px}
+  .receive .btn{margin-top:32px}
+  .receive .btn-note{color:var(--ink-soft)}
+  @media (min-width:960px){
+    .pour{display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center; padding-bottom:40px}
+    .pour .receive{padding:190px var(--right) 40px 3vw}
+  }
+  .cap{font-size:15px; color:var(--ink-soft); margin-top:22px; max-width:30em}
+
+  /* 5. 함께하시려면 */
+  .join{padding:64px 0 72px; border-top:1px solid var(--rule)}
+  .join h2{font-size:clamp(24px,3vw,32px)}
+  .join .p{margin-top:16px}
+  .places{display:flex; flex-wrap:wrap; gap:4px 26px; margin-top:22px}
+  .places a{padding:8px 0; font-weight:700; text-decoration-color:var(--gold); text-decoration-thickness:2px}
+
+  footer{background:var(--navy); color:var(--on-dark-soft); padding:44px 0 52px; font-size:15px}
+  footer p + p{margin-top:10px}
+  footer a{color:var(--on-dark); display:inline-block; padding:4px 0}
+  footer .fine{margin-top:26px; font-size:14px}
+
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} *{transition:none!important} }
 </style>
 </head>
 <body>
-  <main class="wrap">
-    <h1 class="brand">He is alive!</h1>
-    <p class="sig">이미 임한 나라 — <b>그리스도 안에서</b></p>
-    <p class="identity">오늘도 살아계신 하나님을, 그리스도 안에서.
-      그 통치가 당신의 법정과 통장과 식탁에 닿습니다.</p>
+<div class="page" id="page">
+  <svg id="stream" aria-hidden="true"></svg>
 
-    <div class="langs">
-      <a href="#english" lang="en">English</a>
-      <a href="#japanese" lang="ja">日本語</a>
-    </div>
-
-    <div class="dawn"></div>
-
-    <!-- ▼▼ 주 CTA: 카카오 채널 (매일 묵상 푸시). {{KAKAO_CHANNEL_URL}} 을 실제 채널 주소로 교체 ▼▼ -->
-    <a class="cta" href="https://pf.kakao.com/_xaZcGX">
-      📿 매일 묵상 받기 — 카카오 채널 추가
-      <small>새 영상·오늘의 묵상이 카톡으로 도착합니다</small>
-    </a>
-
-    <nav class="links">
-      <!-- 유튜브 -->
-      <a class="card" href="https://www.youtube.com/@BibleStorybyDaul">
-        <span class="ico yt"><svg viewBox="0 0 24 24" fill="#fff"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM9.8 15.3V8.7l5.7 3.3z"/></svg></span>
-        <span class="t"><b>유튜브 · 다울의 성경이야기</b><span>매일 강해 · 쇼츠</span></span>
-        <span class="arrow">›</span>
-      </a>
-      <!-- 인스타그램 -->
-      <a class="card" href="https://www.instagram.com/hungerforbible/">
-        <span class="ico ig"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="#fff" stroke="none"/></svg></span>
-        <span class="t"><b>인스타그램</b><span>릴스 · 묵상 카드</span></span>
-        <span class="arrow">›</span>
-      </a>
-      <!-- 네이버 블로그 -->
-      <a class="card" href="https://blog.naver.com/icbrite">
-        <span class="ico blog"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4h7a6 6 0 0 1 0 12H9v4H7zm2 2v8h5a4 4 0 0 0 0-8z"/></svg></span>
-        <span class="t"><b>네이버 블로그 · 성경 이야기</b><span>긴 글 · 칼럼 아카이브</span></span>
-        <span class="arrow">›</span>
-      </a>
-      <!-- 무료 7편 (임시: 블로그. 7편 시리즈 작성 후 그 글 주소로 교체) -->
-      <a class="card" href="https://blog.naver.com/icbrite">
-        <span class="ico gift"><svg viewBox="0 0 24 24" fill="#fff"><path d="M20 7h-2.2A3 3 0 0 0 12 4.5 3 3 0 0 0 6.2 7H4v4h1v9h14v-9h1zM12 7H9.5A1 1 0 1 1 12 6zm0 0V6a1 1 0 1 1 2.5 1z"/></svg></span>
-        <span class="t"><b>「이미 임한 나라」 7편 (무료)</b><span>처음 오셨다면 여기서 시작</span></span>
-        <span class="arrow">›</span>
-      </a>
-      <!-- 책 소식 (임시: 카카오 채널에서 출간 소식 발송. 이메일 폼 생기면 교체) -->
-      <a class="card" href="https://pf.kakao.com/_xaZcGX">
-        <span class="ico book"><svg viewBox="0 0 24 24" fill="#fff"><path d="M4 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v15l-6-3-6 3zm14 0h2a0 0 0 0 1 0 0v13"/></svg></span>
-        <span class="t"><b>책 《He is alive!》 소식 먼저 받기</b><span>출간 소식은 카카오 채널에서</span></span>
-        <span class="arrow">›</span>
-      </a>
+  <header class="top">
+    <b lang="en">He is alive!</b>
+    <nav aria-label="Languages">
+      <a href="en/" lang="en">English</a>
+      <a href="https://www.youtube.com/@seishomonogatari" lang="ja">日本語</a>
     </nav>
+  </header>
 
-    <!-- 영어 -->
-    <h2 class="lang-h" id="english" lang="en">English</h2>
-    <nav class="links" lang="en" aria-label="English">
-      <a class="card" href="https://www.youtube.com/@BibleStoriesbyDaul">
-        <span class="ico yt"><svg viewBox="0 0 24 24" fill="#fff"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM9.8 15.3V8.7l5.7 3.3z"/></svg></span>
-        <span class="t"><b>YouTube · Bible Stories by Daul</b><span>True stories and Bible passages</span></span>
-        <span class="arrow">›</span>
-      </a>
-      <a class="card" href="en/">
-        <span class="ico blog-en"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg></span>
-        <span class="t"><b>Blog · Bible Stories by Daul</b><span>The written stories behind the videos</span></span>
-        <span class="arrow">›</span>
-      </a>
-    </nav>
+  <main>
+    <!-- 1. 목마름 -->
+    <section class="thirst" id="thirst">
+      <img class="well" src="img/well.jpg" alt="" width="960" height="1080" />
+      <div class="in">
+        <h1><span>말씀에 목마른</span> <span>사람들이</span><br /><span>매일 한 구절을</span><br /><span>함께 외웁니다</span></h1>
+        <blockquote class="verse">하나님이여 사슴이 시냇물을 찾기에 갈급함 같이 내 영혼이 주를 찾기에 갈급하니이다<cite>시편 42:1</cite></blockquote>
+        <div class="act">
+          <a class="btn" href="https://pf.kakao.com/_xaZcGX">매일 한 구절 받기</a>
+          <p class="btn-note">카카오톡 채널 추가 · 무료</p>
+        </div>
+      </div>
+    </section>
 
-    <!-- 일본어 -->
-    <h2 class="lang-h" id="japanese" lang="ja">日本語</h2>
-    <nav class="links" lang="ja" aria-label="日本語">
-      <a class="card" href="https://www.youtube.com/@seishomonogatari">
-        <span class="ico yt"><svg viewBox="0 0 24 24" fill="#fff"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM9.8 15.3V8.7l5.7 3.3z"/></svg></span>
-        <span class="t"><b>YouTube · 聖書ものがたり</b><span>ショート動画・証し・聖書の学び</span></span>
-        <span class="arrow">›</span>
-      </a>
-      <a class="card" href="https://seishomonogatari.blogspot.com/">
-        <span class="ico blog-en"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg></span>
-        <span class="t"><b>ブログ · 聖書ものがたり</b><span>動画のもとになった文章</span></span>
-        <span class="arrow">›</span>
-      </a>
-    </nav>
+    <!-- 2. 왜 외우는가 -->
+    <section class="why">
+      <div class="in">
+        <h2>지난주에 들은 말씀이 기억나십니까</h2>
+        <p class="p">바쁘게 살아도 속이 비어 있는 날이 있습니다. 예배를 드리고 말씀을 들어도 며칠 지나면 무슨 내용이었는지 떠오르지 않습니다. 떠오르지 않는 말씀은 힘든 날에 꺼내 쓸 수 없습니다.</p>
+        <blockquote class="verse">누구든지 목마르거든 내게로 와서 마시라<cite>요한복음 7:37</cite></blockquote>
+      </div>
+    </section>
 
-    <p class="foot">
-      <span class="gold">다울 (Daul)</span> · 오늘도 살아계신 하나님을 증언합니다<br/>
-      이미 임한 나라 — 그리스도 안에서
-    </p>
+    <!-- 3. 하루 한 구절 -->
+    <section class="steps">
+      <div class="in">
+        <h2>그래서 한 구절을 외웁니다</h2>
+        <p class="lead p">많이 읽으려 하지 않습니다. 하루에 한 구절을 오래 붙듭니다.</p>
+        <ol>
+          <li>
+            <h3>듣습니다</h3>
+            <p>그 구절이 앞뒤 문맥에서 무슨 뜻인지, 아침마다 올라오는 「말씀서재」 영상에서 쉬운 말로 풉니다.</p>
+            <a class="go" href="https://www.youtube.com/@BibleStorybyDaul">오늘 구절 듣기 (유튜브)</a>
+          </li>
+          <li>
+            <h3>소리 내어 외웁니다</h3>
+            <p>뜻을 생각하면서 입으로 여러 번 읽습니다. 출근길에도, 설거지하면서도 할 수 있습니다. 그 구절을 내 말로 설명할 수 있으면 다 외운 것입니다.</p>
+            <div class="try" id="try">
+              <p class="label">지금 한 구절 외워 보십시오</p>
+              <p class="verse"><span id="words">내가 주께 범죄하지 아니하려 하여 주의 말씀을 내 마음에 두었나이다</span><cite>시편 119:11</cite></p>
+              <div class="try-row" hidden>
+                <button class="next" type="button">몇 낱말 가리기</button>
+                <p class="say" aria-live="polite">소리 내어 세 번 읽고 누르십시오.</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <h3>더 알고 싶으면 읽습니다</h3>
+            <p>왜 그렇게 풀었는지, 학자들은 어떻게 보는지 구절마다 「암송구절 해설」 글로 적어 둡니다.</p>
+            <a class="go" href="https://blog.naver.com/icbrite">해설 글 읽기 (블로그)</a>
+          </li>
+        </ol>
+      </div>
+    </section>
 
+    <!-- 4. 채워짐 -->
+    <section class="filled">
+      <div class="in">
+        <h2>외운 말씀은 필요한 날에 떠오릅니다</h2>
+        <p class="p">외운 구절은 책을 덮은 뒤에도 남습니다. 걱정으로 잠이 오지 않는 밤에, 화가 치미는 순간에 그 구절이 먼저 떠오릅니다.</p>
+        <p class="own">저는 예수님을 만난 뒤로 말씀에 몹시 목이 말랐습니다. 한 구절을 수백 번 소리 내어 외우던 때에, 그 말씀이 불덩이처럼 가슴에 들어왔습니다. 아프고 슬펐던 마음이 녹아내렸습니다.<small>다울</small></p>
+      </div>
+      <div class="pour">
+      <img class="heart" id="heart" src="img/heart.jpg" alt="성경과 십자가가 떠 있는 금빛 물줄기가 붉은 가슴 안으로 흘러 들어가는 그림" width="900" height="900" />
+      <div class="in receive">
+        <blockquote class="verse">내가 주는 물을 마시는 자는 영원히 목마르지 아니하리니<cite>요한복음 4:14</cite></blockquote>
+        <p class="cap">금빛 물줄기는 말씀과 십자가이고, 붉은 가슴은 그 말씀을 받는 우리입니다.</p>
+        <a class="btn" href="https://pf.kakao.com/_xaZcGX">오늘 구절부터 함께 외우기</a>
+        <p class="btn-note">카카오톡 채널 추가 · 무료</p>
+      </div>
+      </div>
+    </section>
+
+    <!-- 5. 함께하시려면 -->
+    <section class="join">
+      <div class="in">
+        <h2>함께하시려면</h2>
+        <p class="p">가입도 회비도 없습니다. 카카오톡 채널을 추가하시면 새 영상과 묵상이 도착합니다. 다니시는 교회가 있으면 그대로 다니시면서 함께 외우시면 됩니다.</p>
+        <p class="p">구절을 풀고 글을 쓰는 사람은 다울입니다. 다울은 필명입니다.</p>
+        <nav class="places" aria-label="다울의 채널">
+          <a href="https://www.youtube.com/@BibleStorybyDaul">유튜브</a>
+          <a href="https://blog.naver.com/icbrite">블로그</a>
+          <a href="https://www.instagram.com/hungerforbible/">인스타그램</a>
+        </nav>
+      </div>
+    </section>
   </main>
+</div>
+
+<footer>
+  <div class="in">
+    <p lang="en"><a href="en/">English: the written stories</a> · <a href="https://www.youtube.com/@BibleStoriesbyDaul">YouTube</a></p>
+    <p lang="ja"><a href="https://seishomonogatari.blogspot.com/">日本語：聖書ものがたり（ブログ）</a> · <a href="https://www.youtube.com/@seishomonogatari">YouTube</a></p>
+    <p class="fine">책 《He is alive!》는 준비하고 있습니다. 나오면 카카오톡 채널로 알립니다.</p>
+    <p>성경 본문: 개역개정 © 대한성서공회 · 다울 (Daul)</p>
+  </div>
+</footer>
+
+<script>
+/* 물줄기: 우물 바닥의 물빛에서 시작해 왼쪽을 따라 내려가며 굵어지고, 그림 속 강줄기로 이어진다 */
+(function(){
+  var page=document.getElementById('page'), svg=document.getElementById('stream'),
+      hero=document.getElementById('thirst'), heart=document.getElementById('heart');
+  var calm=matchMedia('(prefers-reduced-motion:reduce)').matches, startY=0, endY=1, H=1;
+
+  function box(el){var a=el.getBoundingClientRect(),b=page.getBoundingClientRect();
+    return {x:a.left-b.left,y:a.top-b.top,w:a.width,h:a.height}}
+
+  function draw(){
+    var W=page.clientWidth, h=box(hero), t=box(heart); H=page.scrollHeight;
+    var gx=parseFloat(getComputedStyle(document.querySelector('.top')).paddingLeft);
+    /* 우물 그림(960x1080, 아래 맞춤)에서 물빛이 있는 자리 */
+    var s=Math.max(W/960,h.h/1080);
+    var x0=W/2+(486-480)*s, y0=h.y+h.h-(1080-846)*s;
+    var x1=gx, y1=h.y+h.h+40;
+    var ex=t.x+t.w*.095, ey=t.y+t.h*.11, ew=t.w*.15;
+    startY=y0; endY=ey;
+    var sway=Math.min(16,gx*.22), pts=[], i, n;
+    /* 우물 바닥 → 왼쪽 가장자리 */
+    for(i=0;i<=30;i++){var u=i/30, a=(1-u)*(1-u)*(1-u), b=3*u*(1-u)*(1-u), c=3*u*u*(1-u), d=u*u*u;
+      var mid=(y1-y0);
+      pts.push([a*x0+b*x0+c*x1+d*x1, a*y0+b*(y0+mid*.55)+c*(y1-mid*.45)+d*y1])}
+    /* 아래로 */
+    var yb=ey-330; n=Math.max(20,Math.round((yb-y1)/36));
+    function side(y){var v=(y-y1)/(yb-y1), k=Math.min(1,Math.min(v,1-v)*7); if(v<0||v>1)return x1;
+      return x1+Math.sin(v*Math.PI*6)*sway*k*k*(3-2*k)}
+    for(i=1;i<=n;i++){var yy=y1+(yb-y1)*i/n; pts.push([side(yy),yy])}
+    /* 세 걸음의 점을 물줄기 위에 놓는다 */
+    document.querySelectorAll('.steps li').forEach(function(li){
+      li.style.setProperty('--dx',(side(box(li).y+20)-gx).toFixed(1)+'px')});
+    /* 그림 속 강으로 */
+    for(i=1;i<=16;i++){var q=i/16, e=q*q*(3-2*q); pts.push([x1+(ex-x1)*e, yb+(ey-yb)*q])}
+    var total=ey-y0;
+    function width(p){var k=(p[1]-y0)/total; var w=1.5+k*8.5;
+      var f=Math.max(0,(p[1]-yb)/(ey-yb)); return w+(ew-w)*f*f*f}
+    var L=[],R=[];
+    pts.forEach(function(p,j){
+      var a=pts[Math.max(0,j-1)], b=pts[Math.min(pts.length-1,j+1)];
+      var dx=b[0]-a[0], dy=b[1]-a[1], m=Math.hypot(dx,dy)||1, w=width(p)/2;
+      L.push((p[0]-dy/m*w).toFixed(1)+' '+(p[1]+dx/m*w).toFixed(1));
+      R.unshift((p[0]+dy/m*w).toFixed(1)+' '+(p[1]-dx/m*w).toFixed(1));
+    });
+    var d='M'+L.join('L')+'L'+R.join('L')+'Z';
+    svg.setAttribute('viewBox','0 0 '+W+' '+H);
+    svg.innerHTML='<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="'+y0+'" y2="'+ey+'">'+
+      '<stop offset="0" stop-color="#F5CB6E" stop-opacity=".35"/><stop offset=".04" stop-color="#F5CB6E"/>'+
+      '<stop offset=".45" stop-color="#E2A93B"/><stop offset=".93" stop-color="#E2A93B"/>'+
+      '<stop offset="'+(1-t.h*.07/total)+'" stop-color="#F3CC72"/><stop offset="1" stop-color="#F7DC97" stop-opacity="0"/></linearGradient></defs>'+
+      '<path d="'+d+'" fill="url(#g)" stroke="#F5CB6E" stroke-opacity=".16" stroke-width="7" stroke-linejoin="round" paint-order="stroke"/>';
+    flow();
+  }
+  var tick=false;
+  function flow(){
+    tick=false;
+    if(calm){svg.style.removeProperty('--wet');return}
+    var y=scrollY-page.offsetTop+innerHeight*.80;
+    /* 처음 화면에서도 물이 조금은 보이게 */
+    y=Math.max(y,startY+Math.min(170,innerHeight*.2));
+    svg.style.setProperty('--wet',(y+50).toFixed(0)+'px');
+  }
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(flow)}},{passive:true});
+  addEventListener('resize',draw); addEventListener('load',draw);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+  if(window.ResizeObserver)new ResizeObserver(draw).observe(document.querySelector('main'));
+  draw();
+})();
+
+/* 외워 보기: 누를 때마다 낱말이 더 가려진다. 가려진 낱말을 누르면 그 낱말만 보인다 */
+(function(){
+  var box=document.getElementById('try'), el=document.getElementById('words'),
+      row=box.querySelector('.try-row'), btn=box.querySelector('.next'), say=box.querySelector('.say');
+  var words=el.textContent.trim().split(/\s+/); el.textContent='';
+  var spans=words.map(function(w,i){var s=document.createElement('span'); s.className='w'; s.textContent=w;
+    el.appendChild(s); if(i<words.length-1)el.appendChild(document.createTextNode(' '));
+    s.addEventListener('click',function(){s.classList.remove('hid');s.removeAttribute('aria-label')}); return s});
+  var stages=[
+    {hide:[],btn:'몇 낱말 가리기',say:'소리 내어 세 번 읽고 누르십시오.'},
+    {hide:[2,6,9],btn:'더 가리기',say:'빈칸을 채워 소리 내어 읽으십시오. 막히면 빈칸을 누르십시오.'},
+    {hide:[1,2,3,5,6,8,9],btn:'모두 가리기',say:'한 번 더 읽으십시오.'},
+    {hide:words.map(function(_,i){return i}),btn:'다시 보기',say:'이제 보지 않고 말해 보십시오.'}
+  ], n=0;
+  row.hidden=false;
+  btn.addEventListener('click',function(){
+    n=(n+1)%stages.length; var s=stages[n];
+    spans.forEach(function(x,i){var h=s.hide.indexOf(i)>-1; x.classList.toggle('hid',h);
+      if(h)x.setAttribute('aria-label','가린 낱말'); else x.removeAttribute('aria-label')});
+    btn.textContent=s.btn; say.textContent=s.say;
+  });
+})();
+</script>
 </body>
 </html>
